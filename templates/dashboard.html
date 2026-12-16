@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - UniVibe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="dashboard-body">
+
+    <header>
+        <h2>UniVibe.</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="welcome">
+            <h1>Hello, {{ name }}! 👋</h1>
+            <p>Welcome to your student dashboard.</p>
+            <p>Discover events, explore clubs and enjoy your campus life.</p>
+        </section>
+
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <span>🎉</span>
+                <h2>0</h2>
+                <p>Registered Events</p>
+            </div>
+
+            <div class="stat-card">
+                <span>🎓</span>
+                <h2>0</h2>
+                <p>Joined Clubs</p>
+            </div>
+
+            <div class="stat-card">
+                <span>🏆</span>
+                <h2>0</h2>
+                <p>Certificates</p>
+            </div>
+
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Explore Campus</h2>
+
+            <div class="dashboard-links">
+
+                <a href="/#events" class="dashboard-card">
+                    <span>🎉</span>
+                    <h3>Upcoming Events</h3>
+                    <p>Discover exciting college events.</p>
+                </a>
+
+                <a href="/#clubs" class="dashboard-card">
+                    <span>🎓</span>
+                    <h3>College Clubs</h3>
+                    <p>Find clubs that match your interests.</p>
+                </a>
+
+                <a href="/profile" class="dashboard-card">
+                    <span>👤</span>
+                    <h3>My Profile</h3>
+                    <p>View your student information.</p>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>UniVibe.</h2>
+        <p>Your Campus. Your Events. Your Community.</p>
+    </footer>
+
+</body>
+</html>

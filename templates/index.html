@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniVibe - College Events</title>
+
+    
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>UniVibe.</h2>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#events">Events</a>
+            <a href="#clubs">Clubs</a>
+            <a href="/login">Login</a>
+            <a href="/register" class="nav-btn">Join Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO YOUR CAMPUS COMMUNITY</p>
+
+            <h1>
+                Make Your College
+                <span>Life Unforgettable.</span>
+            </h1>
+
+            <p class="description">
+                Discover exciting events, join amazing clubs,
+                meet new people and create memories that last forever.
+            </p>
+
+            <a href="#events" class="btn">Explore Events →</a>
+            <a href="/register" class="secondary-btn">Get Started</a>
+        </div>
+
+    </section>
+
+    <!-- Events Section -->
+    
+<section id="events" class="events">
+
+    <p class="section-tag">WHAT'S HAPPENING?</p>
+
+    <h2>Upcoming Events</h2>
+
+    <p class="section-description">
+        Don't miss the exciting activities happening on campus.
+    </p>
+
+    <div class="event-container">
+
+        {% for event in events %}
+
+        <div class="event-card">
+
+            <div class="event-icon">{{ event.icon }}</div>
+
+            <h3>{{ event.name }}</h3>
+
+            <p><strong>Date:</strong> {{ event.date }}</p>
+
+            <p>{{ event.description }}</p>
+
+            <a href="/login">Register Now →</a>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+    <!-- Clubs Section -->
+    <section id="clubs" class="clubs">
+
+        <h2>Discover Your Passion</h2>
+
+        <p>
+            Join student clubs, develop your skills and
+            become part of something exciting.
+        </p>
+
+        <a href="/register" class="btn">Explore Clubs →</a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>UniVibe.</h2>
+        <p>Your Campus. Your Events. Your Community.</p>
+        <p>© 2026 UniVibe | College Event & Club Management</p>
+    </footer>
+
+</body>
+</html>
